@@ -301,7 +301,7 @@
 #  define _LIBCPP_NOESCAPE
 #endif
 
-#if __has_cpp_attribute(_Clang::__no_specializations__)
+#if defined(__clang__) && __has_cpp_attribute(_Clang::__no_specializations__)
 #  define _LIBCPP_NO_SPECIALIZATIONS                                                                                   \
     [[_Clang::__no_specializations__("Users are not allowed to specialize this standard library entity")]]
 #else
